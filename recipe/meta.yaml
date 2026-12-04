@@ -1,5 +1,5 @@
 {% set name = "geowombat" %}
-{% set version = "2.5.3" %}
+{% set version = "2.5.4" %}
 
 
 package:
@@ -8,11 +8,11 @@ package:
 
 source:
   url: https://github.com/jgrss/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 0cfc2cde14bd670053477309d8d7616866110b516f2d10ceb21cf393a748a02a
+  sha256: 5bfc3dfeeeb06fba19a7d1cb8869e64ddc8e1cbae4a47e84b1f79c59c751c3f2
 
 build:
   number: 0
-  skip: true  # [py<310]
+  skip: true  # [py<310 or py>=314]
 
 requirements:
   build:
