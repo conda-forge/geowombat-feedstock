@@ -1,8 +1,6 @@
 bot:
   automerge: true
   inspection: hint-all
-build_platform:
-  osx_arm64: osx_64
 conda_build_tool: conda-build+conda-libmamba-solver
 
 conda_build:
@@ -19,3 +17,5 @@ test: native_and_emulated
 #   targets:
 #   - - conda-forge
 #     - main 
+provider:
+  osx_arm64: default
