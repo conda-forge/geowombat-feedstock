@@ -12,7 +12,7 @@ source:
 
 build:
   number: 0
-  skip: true  # [py<310]
+  skip: true  # [py<310 or py>=314]
 
 requirements:
   build:
