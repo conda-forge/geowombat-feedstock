@@ -1,6 +1,6 @@
 bot:
   automerge: true
-  inspection: hint-all
+  inspection: hint
 build_platform:
   osx_arm64: osx_64
 build_with_mambabuild: true
